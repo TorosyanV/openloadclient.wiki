@@ -1,5 +1,3 @@
-### General Information
-
 Base-URL for our API is **https://api.openload.co/1** (note the 1 for version 1 behind the /)
 
 All requests to the API shall be HTTP/1.1 GET
